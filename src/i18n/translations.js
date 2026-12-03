@@ -1,3 +1,6 @@
+// Jahre seit Gründung (2011) – zählt jedes Jahr automatisch weiter.
+const YEARS_ACTIVE = new Date().getFullYear() - 2011;
+
 export const translations = {
   de: {
     nav: { about: 'Agentur', services: 'Leistungen', authors: 'Fachbereiche', process: 'Ablauf', contact: 'Kontakt' },
@@ -24,7 +27,7 @@ export const translations = {
     stats: {
       kicker: 'Zahlen & Fakten|In aller Stille...',
       items: [
-        { n: 14, label: 'Jahre still im', suffix: 'Hintergrund...' },
+        { n: YEARS_ACTIVE, label: 'Jahre still im', suffix: 'Hintergrund...' },
         { n: 3, label: 'Standorte in', suffix: 'Berlin, Wien, Zürich...' },
         { n: 12400, label: 'begleitete', suffix: 'Arbeiten seit 2011...' },
         { n: 47, label: 'wissenschaftliche', suffix: 'Fachbereiche...' }
@@ -102,7 +105,7 @@ export const translations = {
     stats: {
       kicker: 'Numbers & Facts|In silence...',
       items: [
-        { n: 14, label: 'years quietly in the', suffix: 'background...' },
+        { n: YEARS_ACTIVE, label: 'years quietly in the', suffix: 'background...' },
         { n: 3, label: 'locations in', suffix: 'Berlin, Vienna, Zurich...' },
         { n: 12400, label: 'papers accompanied', suffix: 'since 2011...' },
         { n: 47, label: 'academic', suffix: 'disciplines...' }
