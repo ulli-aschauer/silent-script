@@ -12,7 +12,7 @@ export const translations = {
     },
     about: {
       kicker: 'Agentur|Leise. Klar. Fundiert.',
-      title: 'Ihre Ghostwriting-Agentur',
+      title: 'Ihre Agentur für wissenschaftliches Schreiben',
       lead: 'Silent Script wurde von Akademikern für Akademiker gegründet. Wir verstehen den Druck von Fristen, den Anspruch an Qualität und den Wunsch nach Diskretion. Deshalb arbeiten wir seit über einem Jahrzehnt still im Hintergrund — damit Sie im Vordergrund glänzen können.',
       h1: 'Unser Herz schlägt für Wissenschaft',
       p1: 'Wir sind keine Textfabrik. Bei uns arbeiten promovierte Autorinnen und Autoren, die Ihr Fachgebiet nicht nur kennen, sondern lieben. Jede Arbeit entsteht in einem persönlichen Dialog — Ihre These, Ihr Stil, Ihre Argumentation.',
@@ -90,7 +90,7 @@ export const translations = {
     },
     about: {
       kicker: 'Agency|Quiet. Clear. Founded.',
-      title: 'Your ghostwriting agency',
+      title: 'Your academic writing agency',
       lead: 'Silent Script was founded by academics for academics. We understand deadline pressure, the demand for quality and the need for discretion. For over a decade we have worked quietly in the background — so you can shine in the foreground.',
       h1: 'Our heart beats for scholarship',
       p1: 'We are not a text factory. Our authors hold doctorates and love their field. Every paper is developed in a personal dialogue — your thesis, your voice, your argument.',
