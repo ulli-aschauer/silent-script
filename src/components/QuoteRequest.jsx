@@ -78,7 +78,7 @@ const QuoteRequest = ({ prefill }) => {
             <p className="text-lg text-[#14110F]/75 leading-relaxed max-w-md">{L.lead}</p>
             <div className="mt-8 flex items-center gap-3 text-sm text-[#14110F]/70">
               <Sparkles className="w-4 h-4 text-[#C1613E]" />
-              <span>{de ? '380 promovierte Autor:innen — 47 Fachbereiche' : '380 doctoral authors — 47 disciplines'}</span>
+              <span>{de ? 'Verschiedene Fachautor:innen — 47 Fachbereiche' : 'A range of specialist authors — 47 disciplines'}</span>
             </div>
           </div>
           <div className="lg:col-span-7">

@@ -25,7 +25,7 @@ export const translations = {
       kicker: 'Zahlen & Fakten|In aller Stille...',
       items: [
         { n: 14, label: 'Jahre still im', suffix: 'Hintergrund...' },
-        { n: 380, label: 'promovierte', suffix: 'Autor:innen weltweit...' },
+        { n: 3, label: 'Standorte in', suffix: 'Berlin, Wien, Zürich...' },
         { n: 12400, label: 'begleitete', suffix: 'Arbeiten seit 2011...' },
         { n: 47, label: 'wissenschaftliche', suffix: 'Fachbereiche...' }
       ],
@@ -44,7 +44,7 @@ export const translations = {
     authors: {
       kicker: 'Unsere Autoren|Wenn Fachwissen leise spricht...',
       title: 'Fundamental. Fachlich. Familiär.',
-      lead: 'Bei Silent Script schreibt kein Algorithmus und kein Berufseinsteiger. Unsere 380 Autor:innen sind promoviert, habilitiert oder unterrichten selbst an renommierten Hochschulen. Sie kommen aus über 47 Fachbereichen — von Medizin bis Rechtswissenschaft, von BWL bis Philosophie.',
+      lead: 'Bei Silent Script schreibt kein Algorithmus und kein Berufseinsteiger. Unsere Autor:innen sind promoviert, habilitiert oder unterrichten selbst an renommierten Hochschulen. Sie kommen aus über 47 Fachbereichen — von Medizin bis Rechtswissenschaft, von BWL bis Philosophie.',
       cards: [
         { field: 'Wirtschaft & Recht', name: 'Dr. iur. / Dr. rer. pol.', desc: 'Steuerrecht, Handelsrecht, Corporate Finance, Controlling und Volkswirtschaftslehre.' },
         { field: 'Medizin & Life Science', name: 'Dr. med. / Dr. rer. nat.', desc: 'Klinische Studien, Pharmakologie, Molekularbiologie und Pflegewissenschaft.' },
@@ -103,7 +103,7 @@ export const translations = {
       kicker: 'Numbers & Facts|In silence...',
       items: [
         { n: 14, label: 'years quietly in the', suffix: 'background...' },
-        { n: 380, label: 'doctoral authors', suffix: 'worldwide...' },
+        { n: 3, label: 'locations in', suffix: 'Berlin, Vienna, Zurich...' },
         { n: 12400, label: 'papers accompanied', suffix: 'since 2011...' },
         { n: 47, label: 'academic', suffix: 'disciplines...' }
       ],
@@ -122,7 +122,7 @@ export const translations = {
     authors: {
       kicker: 'Our Authors|When expertise speaks softly...',
       title: 'Fundamental. Expert. Familiar.',
-      lead: 'At Silent Script no algorithm and no beginner writes. Our 380 authors hold doctorates, habilitations or teach at renowned universities. They cover 47 fields — from medicine to law, from business to philosophy.',
+      lead: 'At Silent Script no algorithm and no beginner writes. Our authors hold doctorates, habilitations or teach at renowned universities. They cover 47 fields — from medicine to law, from business to philosophy.',
       cards: [
         { field: 'Business & Law', name: 'Dr. iur. / Dr. rer. pol.', desc: 'Tax law, commercial law, corporate finance, controlling and economics.' },
         { field: 'Medicine & Life Science', name: 'Dr. med. / Dr. rer. nat.', desc: 'Clinical trials, pharmacology, molecular biology and nursing science.' },
