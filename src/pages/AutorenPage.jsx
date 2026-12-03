@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback, useMemo } from 'react';
 import { Lock, Send, CheckCircle2, Mail, User, ShieldCheck, Briefcase, Clock, History, Inbox } from 'lucide-react';
-import { DEMO } from '../config';
+import { DEMO, url } from '../config';
 import { authorApi, TOKEN_KEY, errorText } from '../portal/api';
 import {
   PortalHeader, Brand, DemoBanner, Toggle, FieldPicker, Stat, OrderHead, OrderFacts, Meta,
@@ -93,7 +93,7 @@ const Register = ({ onDone, switchTo }) => {
 
       <label className="flex items-start gap-3 text-sm text-[#14110F]/75 cursor-pointer">
         <input type="checkbox" required checked={f.confirm} onChange={(e) => setF({ ...f, confirm: e.target.checked })} className="mt-1" />
-        Ich bestätige, dass meine Angaben wahrheitsgemäß sind, und behandle alle Auftragsdaten vertraulich.
+        <span>Ich bestätige, dass meine Angaben wahrheitsgemäß sind, und behandle alle Auftragsdaten vertraulich. Es gelten die <a href={url('/agb#teil-b')} target="_blank" rel="noreferrer" className="text-[#C1613E] underline">Nutzungsbedingungen für Autor:innen</a>; Hinweise zum Datenschutz finden Sie in der <a href={url('/datenschutz')} target="_blank" rel="noreferrer" className="text-[#C1613E] underline">Datenschutzerklärung</a>.</span>
       </label>
 
       <ErrorText>{err}</ErrorText>

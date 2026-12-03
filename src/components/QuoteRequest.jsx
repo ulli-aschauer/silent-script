@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import axios from 'axios';
+import { Link } from 'react-router-dom';
 import { useLang } from '../i18n/LanguageContext';
 import SectionKicker from './SectionKicker';
 import { Send, Loader2, CheckCircle2, Sparkles } from 'lucide-react';
@@ -27,6 +28,8 @@ const QuoteRequest = ({ prefill }) => {
     work_type: de ? 'Art der Arbeit' : 'Type of work',
     topic: de ? 'Thema der Arbeit (z.B. KI im Mittelstand)' : 'Topic (e.g. AI in SMEs)',
     privacy: de ? 'Thema und Details sehen passende Autor:innen anonym. Bitte keine Namen eintragen.' : 'Matching authors see topic and details anonymously. Please do not include names.',
+    privacyLink: de ? 'Datenschutzerklärung' : 'privacy policy',
+    privacyPre: de ? 'Mehr dazu in unserer' : 'More in our',
     pages: de ? 'Seitenzahl (ca.)' : 'Pages (approx.)',
     deadline: de ? 'Abgabefrist (z.B. 15.11.2025)' : 'Deadline (e.g. 15/11/2025)',
     message: de ? 'Weitere Details (optional)' : 'Additional details (optional)',
@@ -108,7 +111,7 @@ const QuoteRequest = ({ prefill }) => {
                   <input required value={form.deadline} onChange={(e) => setForm({...form, deadline: e.target.value})} placeholder={L.deadline} className={cls} />
                 </div>
                 <textarea rows={4} value={form.message} onChange={(e) => setForm({...form, message: e.target.value})} placeholder={L.message} className={cls + ' resize-none'} />
-                <p className="text-xs text-[#14110F]/50">{L.privacy}</p>
+                <p className="text-xs text-[#14110F]/50">{L.privacy} {L.privacyPre} <Link to="/datenschutz" className="underline hover:text-[#C1613E]">{L.privacyLink}</Link>.</p>
                 <div className="flex items-center justify-between flex-wrap gap-4 pt-2">
                   <button type="submit" disabled={state === 'sending'} className="group inline-flex items-center gap-3 bg-[#14110F] text-[#F7F3ED] px-8 py-4 rounded-full text-sm tracking-wide hover:bg-[#C1613E] transition-colors disabled:opacity-60">
                     {state === 'sending' ? <Loader2 className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4 group-hover:translate-x-1 transition-transform" />}

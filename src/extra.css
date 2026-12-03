@@ -21,6 +21,9 @@
 .mt-0\.5 {
     margin-top: 0.125rem
 }
+.mt-12 {
+    margin-top: 3rem
+}
 .mt-5 {
     margin-top: 1.25rem
 }
@@ -84,11 +87,17 @@
 .bg-\[\#14110F\]\/5 {
     background-color: rgb(20 17 15 / 0.05)
 }
+.bg-\[\#C1613E\]\/10 {
+    background-color: rgb(193 97 62 / 0.1)
+}
 .bg-\[\#C1613E\]\/5 {
     background-color: rgb(193 97 62 / 0.05)
 }
 .p-5 {
     padding: 1.25rem
+}
+.pb-24 {
+    padding-bottom: 6rem
 }
 .pt-20 {
     padding-top: 5rem
@@ -111,15 +120,27 @@
 .text-\[\#14110F\]\/80 {
     color: rgb(20 17 15 / 0.8)
 }
+.text-\[\#14110F\]\/85 {
+    color: rgb(20 17 15 / 0.85)
+}
 @media (min-width: 640px) {
+    .sm\:col-span-2 {
+        grid-column: span 2 / span 2
+    }
     .sm\:inline {
         display: inline
     }
     .sm\:shrink-0 {
         flex-shrink: 0
     }
+    .sm\:grid-cols-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr))
+    }
     .sm\:flex-nowrap {
         flex-wrap: nowrap
+    }
+    .sm\:gap-4 {
+        gap: 1rem
     }
     .sm\:text-right {
         text-align: right

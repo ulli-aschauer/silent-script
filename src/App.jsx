@@ -16,6 +16,9 @@ import AdminPage from './pages/AdminPage';
 import AutorenPage from './pages/AutorenPage';
 import KontaktPage from './pages/KontaktPage';
 import BestaetigungPage from './pages/BestaetigungPage';
+import ImpressumPage from './pages/legal/ImpressumPage';
+import DatenschutzPage from './pages/legal/DatenschutzPage';
+import AgbPage from './pages/legal/AgbPage';
 
 const Home = () => {
   const [prefill, setPrefill] = React.useState('');
@@ -52,6 +55,9 @@ function App() {
           <Route path="/autoren" element={<AutorenPage />} />
           <Route path="/kontakt" element={<KontaktPage />} />
           <Route path="/bestaetigung/:token" element={<BestaetigungPage />} />
+          <Route path="/impressum" element={<ImpressumPage />} />
+          <Route path="/datenschutz" element={<DatenschutzPage />} />
+          <Route path="/agb" element={<AgbPage />} />
         </Routes>
       </BrowserRouter>
     </LanguageProvider>

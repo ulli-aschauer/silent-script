@@ -1,7 +1,11 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { useLang } from '../i18n/LanguageContext';
 import siteLogo from '../assets/brand/silent-script-logo-light.png';
 import ownerLogo from '../assets/brand/ph-light.png';
+
+// Reihenfolge wie t.footer.links: Impressum, Datenschutz, AGB
+const LEGAL_PATHS = ['/impressum', '/datenschutz', '/agb'];
 
 const Footer = () => {
   const { t, lang } = useLang();
@@ -19,8 +23,8 @@ const Footer = () => {
           <div>
             <div className="text-[10px] uppercase tracking-widest text-[#C1613E] mb-4">{t.footer.col3}</div>
             <ul className="space-y-2">
-              {t.footer.links.map((l) => (
-                <li key={l}><a href="#" className="text-[#F7F3ED]/70 hover:text-[#C1613E] transition-colors">{l}</a></li>
+              {t.footer.links.map((l, i) => (
+                <li key={l}><Link to={LEGAL_PATHS[i]} className="text-[#F7F3ED]/70 hover:text-[#C1613E] transition-colors">{l}</Link></li>
               ))}
             </ul>
           </div>

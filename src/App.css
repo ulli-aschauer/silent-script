@@ -12,12 +12,12 @@
 html { scroll-behavior: smooth; }
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   font-feature-settings: 'ss01' on, 'cv11' on;
 }
 
 .font-serif {
-  font-family: 'Fraunces', 'Playfair Display', Georgia, serif;
+  font-family: 'Fraunces Variable', 'Fraunces', 'Playfair Display', Georgia, serif;
   font-optical-sizing: auto;
   font-variation-settings: 'SOFT' 50, 'WONK' 0;
 }

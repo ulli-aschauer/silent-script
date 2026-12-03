@@ -3,7 +3,7 @@ export const translations = {
     nav: { about: 'Agentur', services: 'Leistungen', authors: 'Fachbereiche', process: 'Ablauf', contact: 'Kontakt' },
     langToggle: 'EN',
     hero: {
-      eyebrow: 'Wissenschaftlicher Schreibservice seit 2011',
+      eyebrow: 'Wissenschaftlicher Konzeptservice seit 2011',
       title: 'Silent Script.',
       titleAccent: 'Ihre Gedanken. Unser Handwerk.',
       subtitle: 'Wir schreiben wissenschaftliche Arbeiten, die überzeugen — diskret, präzise und akademisch fundiert.',
@@ -57,7 +57,7 @@ export const translations = {
       title: 'So arbeiten wir',
       steps: [
         { n: '01', t: 'Erstgespräch', d: 'Sie schildern Ihr Thema, Ihre Deadline und Ihre Wünsche. Kostenlos und unverbindlich.' },
-        { n: '02', t: 'Autor:in-Matching', d: 'Wir wählen aus 380 Fachautor:innen die passende Person für Ihr Fachgebiet.' },
+        { n: '02', t: 'Autor:in-Matching', d: 'Wir wählen aus verschiedenen Fachautor:innen die passende Person für Ihr Fachgebiet.' },
         { n: '03', t: 'Kapitelweise Lieferung', d: 'Sie erhalten Ihre Arbeit in Etappen, kommentieren jede Passage und lenken den Kurs.' },
         { n: '04', t: 'Endkorrektur', d: 'Lektorat, Plagiatsprüfung und formale Endkontrolle — alles inklusive.' }
       ]
@@ -74,14 +74,14 @@ export const translations = {
       col2: 'Kontakt',
       col3: 'Rechtliches',
       links: ['Impressum', 'Datenschutz', 'AGB'],
-      copy: '© 2025 Silent Script — Alle Rechte vorbehalten.'
+      copy: '© 2027 Silent Script — Alle Rechte vorbehalten.'
     }
   },
   en: {
     nav: { about: 'Agency', services: 'Services', authors: 'Disciplines', process: 'Process', contact: 'Contact' },
     langToggle: 'DE',
     hero: {
-      eyebrow: 'Academic writing service since 2011',
+      eyebrow: 'Academic concept service since 2011',
       title: 'Silent Script.',
       titleAccent: 'Your ideas. Our craft.',
       subtitle: 'We write academic papers that convince — discreetly, precisely and scholarly grounded.',
@@ -135,7 +135,7 @@ export const translations = {
       title: 'How we work',
       steps: [
         { n: '01', t: 'First conversation', d: 'You describe your topic, deadline and wishes. Free and non-binding.' },
-        { n: '02', t: 'Author matching', d: 'We pick the right expert for your field from 380 doctoral authors.' },
+        { n: '02', t: 'Author matching', d: 'We pick the right expert for your field from a range of specialist authors.' },
         { n: '03', t: 'Chapter delivery', d: 'You receive your paper in stages, comment on every passage and steer the course.' },
         { n: '04', t: 'Final proofing', d: 'Editing, plagiarism check and formal control — all included.' }
       ]
@@ -152,7 +152,7 @@ export const translations = {
       col2: 'Contact',
       col3: 'Legal',
       links: ['Imprint', 'Privacy', 'Terms'],
-      copy: '© 2025 Silent Script — All rights reserved.'
+      copy: '© 2027 Silent Script — All rights reserved.'
     }
   }
 };

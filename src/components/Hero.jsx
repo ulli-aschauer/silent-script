@@ -41,7 +41,7 @@ const Hero = () => {
           </div>
           <div className="absolute -bottom-6 -left-6 bg-[#F7F3ED] border border-[#14110F]/10 px-5 py-3 rounded-sm shadow-sm">
             <div className="text-[10px] uppercase tracking-widest text-[#14110F]/50">est. 2011</div>
-            <div className="font-serif text-lg text-[#14110F]">Ingolstadt — Berlin — Zürich</div>
+            <div className="font-serif text-lg text-[#14110F]">Berlin — Wien — Zürich</div>
           </div>
         </div>
       </div>

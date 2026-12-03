@@ -86,6 +86,14 @@ Am Code ändert sich nichts, die Seite funktioniert unter jeder Domain.
 Neue Registrierungen müssen im Admin-Bereich freigeschaltet werden.
 Ohne E-Mail-Versand zeigt der Admin-Bereich den Link für den Kunden zum manuellen Weitergeben an.
 
+## Impressum, Datenschutz, AGB
+
+Alle Firmenangaben (Adresse, Handelsregister, Steuernummer, E-Mail …) stehen zentral in
+`src/data/legal.js`. Leere Felder erscheinen auf der Seite als „[wird ergänzt]“.
+Beim Umzug zu einem anderen Hoster oder bei Einrichtung des E-Mail-Versands dort `PROVIDERS` anpassen.
+
+Schriften und Bilder liegen lokal im Projekt – beim Seitenaufruf gehen keine Daten an Google oder Bilddienste.
+
 ## Gestaltung (CSS)
 
 Die Seite nutzt die übernommene `src/index.css`. Fehlende Tailwind-Klassen ergänzt
