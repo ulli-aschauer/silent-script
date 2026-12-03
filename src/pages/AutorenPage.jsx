@@ -15,7 +15,7 @@ import { fieldLabel, workTypeLabel } from '../data/fields';
 const STEPS = [
   ['Registrieren', 'Profil mit Fachbereichen anlegen. Unser Team prüft und schaltet frei.'],
   ['Passende Aufträge', 'Sie sehen offene Aufträge in Ihren Fachbereichen – auf Wunsch auch per E-Mail.'],
-  ['Bewerben', 'Sie entscheiden selbst, ob Sie sich mit dem Thema auskennen.'],
+  ['Bewerben', 'Sie entscheiden selbst, wo Ihre Expertisen liegen.'],
   ['Erstgespräch', 'Der Kunde prüft vorab Ihr Profil (z.B. dass Sie nicht sein Prüfer sind). Danach lernen Sie sich kennen.'],
 ];
 
