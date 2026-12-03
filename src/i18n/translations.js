@@ -3,7 +3,7 @@ export const translations = {
     nav: { about: 'Agentur', services: 'Leistungen', authors: 'Fachbereiche', process: 'Ablauf', contact: 'Kontakt' },
     langToggle: 'EN',
     hero: {
-      eyebrow: 'Wissenschaftliches Ghostwriting seit 2011',
+      eyebrow: 'Wissenschaftlicher Schreibservice seit 2011',
       title: 'Silent Script.',
       titleAccent: 'Ihre Gedanken. Unser Handwerk.',
       subtitle: 'Wir schreiben wissenschaftliche Arbeiten, die überzeugen — diskret, präzise und akademisch fundiert.',
@@ -81,7 +81,7 @@ export const translations = {
     nav: { about: 'Agency', services: 'Services', authors: 'Disciplines', process: 'Process', contact: 'Contact' },
     langToggle: 'DE',
     hero: {
-      eyebrow: 'Academic ghostwriting since 2011',
+      eyebrow: 'Academic writing service since 2011',
       title: 'Silent Script.',
       titleAccent: 'Your ideas. Our craft.',
       subtitle: 'We write academic papers that convince — discreetly, precisely and scholarly grounded.',
